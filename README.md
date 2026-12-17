@@ -19,10 +19,8 @@ image warping (OpenCV).
 Python, OpenCV, Streamlit, SQLite
 [+ auth library: check requirements.txt]
 
-## Screenshots
-![Home](docs/home.png)
-![Stitching result](docs/result.png)
-![Gallery](docs/gallery.png)
+## For an example
+Please refer to the file `Presentation_and_user_guide.pdf`
 
 ## Status
 Built in 2023 and runs on localhost. Dependency versions were not
